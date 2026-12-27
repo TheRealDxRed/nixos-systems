@@ -35,4 +35,11 @@ in
     ];
     password = "";
   };
+
+  school = mkUserDefaults {
+    extraGroups = [
+      "networkmanager"
+    ];
+    password = "";
+  };
 }

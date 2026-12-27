@@ -119,6 +119,7 @@
             ./modules/login/regreet.nix
             ./modules/desktop/hyprland.nix
             ./modules/desktop/stylix.nix
+            ./modules/virtualisation-host.nix
           ];
           staticUsers = [
             "root"
