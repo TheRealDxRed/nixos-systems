@@ -61,9 +61,15 @@
           staticUsers,
           dynamicUsers,
         }:
+        let
+          pkgs = import nixpkgs {
+            inherit system;
+            config.allowUnfree = true;
+          };
+        in
         inputs.nixpkgs.lib.nixosSystem {
           inherit system;
-          specialArgs = { inherit inputs; };
+          specialArgs = { inherit inputs pkgs; };
           modules = [
             ./base.nix
 
@@ -113,7 +119,6 @@
           system = "x86_64-linux";
           extraModules = [
             stylix.nixosModules.stylix
-            { nixpkgs.config.allowUnfree = true; }
 
             ./hosts/redpanda.nix
             ./modules/laptop.nix
