@@ -125,6 +125,7 @@
             ./modules/laptop.nix
             # ./modules/virtualisation-host.nix
             ./modules/login/regreet.nix
+            ./modules/desktop/appimage.nix
             ./modules/desktop/hyprland.nix
             ./modules/desktop/stylix.nix
           ];
