@@ -123,7 +123,7 @@
 
             ./hosts/redpanda.nix
             ./modules/laptop.nix
-            ./modules/virtualisation-host.nix
+            # ./modules/virtualisation-host.nix
             ./modules/login/regreet.nix
             ./modules/desktop/hyprland.nix
             ./modules/desktop/stylix.nix
