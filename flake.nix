@@ -116,10 +116,11 @@
 
             ./hosts/redpanda.nix
             ./modules/laptop.nix
+            ./modules/unfree.nix
+            ./modules/virtualisation-host.nix
             ./modules/login/regreet.nix
             ./modules/desktop/hyprland.nix
             ./modules/desktop/stylix.nix
-            ./modules/virtualisation-host.nix
           ];
           staticUsers = [
             "root"
