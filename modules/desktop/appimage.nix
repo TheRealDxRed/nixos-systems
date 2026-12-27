@@ -14,12 +14,6 @@
         pkgs.xcbutilimage
         pkgs.xcbutilrenderutil
       ];
-
-      extraBwrapArgs = [
-        "--setenv"
-        "QT_QPA_PLATFORM"
-        "xcb"
-      ];
     };
   };
 }
