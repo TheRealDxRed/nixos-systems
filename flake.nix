@@ -113,6 +113,7 @@
           system = "x86_64-linux";
           extraModules = [
             stylix.nixosModules.stylix
+            { nixpkgs.config.allowUnfree = true; }
 
             ./hosts/redpanda.nix
             ./modules/laptop.nix
