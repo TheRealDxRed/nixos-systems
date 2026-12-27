@@ -274,11 +274,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798333605,
-        "narHash": "sha256-DpMSJbkXoj0nieOSk+eWSP6wu2I9xPlw1kNo+J5FIB0=",
+        "lastModified": 1798338176,
+        "narHash": "sha256-7Pdd3Yz4m6cgGvGuDNQTpgJNqJynIT9qCI3Tg0GXodM=",
         "owner": "TheRealDxRed",
         "repo": "home-manager-users",
-        "rev": "72caa5c8d1503719d8970b7830e0e57deaa67e13",
+        "rev": "5754a5fa033eba8e469b2f3a5b812e20e8be73aa",
         "type": "github"
       },
       "original": {
