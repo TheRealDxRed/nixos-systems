@@ -15,12 +15,13 @@
     "quiet"
     "udev.log_level=3"
   ];
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   stylix = {
     enable = true;
     autoEnable = true;
   };
-  
+
   nix.settings = {
     experimental-features = [
       "nix-command"
